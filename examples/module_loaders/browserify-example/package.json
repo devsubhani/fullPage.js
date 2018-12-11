@@ -4,7 +4,7 @@
   "description": "",
   "main": "dist/index.html",
   "scripts": {
-    "build": "browserify src/index.js > dist/main.js"
+    "build": "node init && browserify src/index.js > dist/main.js"
   },
   "author": "",
   "license": "GPLv3",
